@@ -21,6 +21,10 @@ jobs:
 
       - name: Display Python version
         run: python --version
+      
+      - name: Build message
+        run: echo "Building Cloud CI Application..."
+      
 
       - name: Run application
         run: python app.py
